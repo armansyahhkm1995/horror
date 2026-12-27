@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>TheRealNapNap — Horror from Japan (concept preview)</title>
+<style>
+:root{--bg:#07060a;--card:#131118;--ink:#f3efe8;--dim:#aaa3b0;--red:#ff3b4e;--line:#34303d}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:radial-gradient(120% 60% at 50% 0,#2a0b14 0,var(--bg) 70%) var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Hiragino Sans",sans-serif;min-height:100vh;padding:20px 16px 32px}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 1px,transparent 1px 4px)}
+main{max-width:420px;margin:0 auto}
+.mono{font-family:ui-monospace,"SF Mono",Menlo,monospace;letter-spacing:.08em}
+.osd{display:flex;justify-content:space-between;font-size:12px;color:var(--dim)}
+.rec{color:var(--red)}
+header{text-align:center;margin:18px 0 20px}
+.ghost{width:104px;height:104px;animation:float 4s ease-in-out infinite}
+h1{font-size:clamp(28px,9vw,38px);line-height:1.1;margin-top:10px;font-weight:900;letter-spacing:.01em;text-shadow:2px 0 var(--red),-2px 0 #2ad4ff55;animation:glitch 6s steps(1) infinite}
+.jp{color:var(--red);font-size:13px;margin-top:6px}
+.tag{color:var(--dim);margin-top:8px}
+.status{margin:0 0 16px;border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--card);text-align:center}
+.status b{display:block;font-size:15px}
+.status span{font-size:13px;color:var(--dim)}
+.status.on{border-color:var(--red)}
+.status.on b{color:var(--red)}
+a.btn{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px;padding:10px 16px;margin-bottom:10px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);text-decoration:none}
+a.btn b{display:block;font-size:17px}
+a.btn small{display:block;color:var(--dim);font-size:13px}
+a.btn i{font-style:normal;color:var(--red);font-size:20px}
+a.btn:hover,a.btn:focus-visible{border-color:var(--red);outline:none;background:#1c1119}
+a.main{background:var(--red);border-color:var(--red);color:#12040a}
+a.main small,a.main i{color:#12040a}
+a.main:hover,a.main:focus-visible{background:#ff5c6c;border-color:#fff}
+h2{font-size:12px;color:var(--dim);margin:24px 0 10px}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:12px;overflow:hidden}
+td{padding:10px 14px;border-bottom:1px solid var(--line)}
+tr:last-child td{border:0}
+td:last-child{text-align:right;white-space:nowrap}
+.pua{margin-top:16px;text-align:center;color:var(--dim);font-size:14px}
+footer{margin-top:24px;text-align:center;font-size:12px;color:var(--dim)}
+footer a{color:var(--ink)}
+@keyframes float{50%{transform:translateY(-6px)}}
+@keyframes glitch{92%{transform:translateX(3px)}94%{transform:translateX(-2px)}96%{transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<main>
+<div class="osd mono"><span class="rec">● REC</span><span id="clock">JST --:--</span></div>
+<header>
+<svg class="ghost" viewBox="0 0 120 120" role="img" aria-label="A little ghost pug">
+<path d="M60 10C34 10 22 30 22 54v54l13-9 12 11 13-11 13 11 12-11 13 9V54C98 30 86 10 60 10Z" fill="#f3efe8"/>
+<path d="M31 24c-12 2-17 14-13 27 9-2 16-9 19-20Zm58 0c12 2 17 14 13 27-9-2-16-9-19-20Z" fill="#3a2f33"/>
+<ellipse cx="60" cy="68" rx="21" ry="17" fill="#3a2f33"/>
+<circle cx="44" cy="50" r="7" fill="#07060a"/><circle cx="76" cy="50" r="7" fill="#07060a"/>
+<circle cx="46" cy="48" r="2" fill="#fff"/><circle cx="78" cy="48" r="2" fill="#fff"/>
+<ellipse cx="60" cy="62" rx="7" ry="5" fill="#07060a"/>
+<path d="M54 74q6 4 12 0" stroke="#07060a" stroke-width="3" fill="none"/>
+<path d="M57 76q3 9 6 0Z" fill="#ff3b4e"/>
+</svg>
+<h1>TheRealNapNap</h1>
+<p class="jp" lang="ja">日本からホラー配信中</p>
+<p class="tag">Horror from Japan. Big scares, chat vs me.</p>
+</header>
+
+<div class="status" id="status" aria-live="polite"><b>Mon · Tue · Wed · Fri 4–7pm JST</b><span>Sat 3–7pm JST</span></div>
+
+<nav aria-label="Links">
+<a class="btn main" href="https://www.twitch.tv/therealnapnap"><span><b>Watch on Twitch</b><small>Live horror streams</small></span><i aria-hidden="true">▶</i></a>
+<a class="btn" href="https://youtube.com/@therealnapnap"><span><b>YouTube</b><small>Playthroughs and highlights</small></span><i aria-hidden="true">›</i></a>
+<a class="btn" href="https://www.tiktok.com/@blanap2003"><span><b>TikTok</b><small>Short scare clips</small></span><i aria-hidden="true">›</i></a>
+<a class="btn" href="https://www.instagram.com/therealnapnap"><span><b>Instagram</b><small>Behind the stream</small></span><i aria-hidden="true">›</i></a>
+<a class="btn" href="https://discord.gg/HhAzSzXkV"><span><b>Discord</b><small>Join the NapNap Family</small></span><i aria-hidden="true">›</i></a>
+<a class="btn" href="https://www.ultisupps.com/?ref=amipwkip"><span><b>Ulti Supps</b><small>Partner link</small></span><i aria-hidden="true">›</i></a>
+</nav>
+
+<h2 class="mono">STREAM SCHEDULE · <span lang="ja">配信予定</span></h2>
+<table>
+<tr><td>Mon · Tue · Wed · Fri</td><td>4–7pm JST</td></tr>
+<tr><td>Saturday</td><td>3–7pm JST</td></tr>
+<tr><td>Thursday · Sunday</td><td>Lights out</td></tr>
+</table>
+
+<p class="pua">🐾 Pua the pug may steal the stream at any time.</p>
+
+<footer>
+<p><a href="mailto:blanap2003@gmail.com">Business inquiries</a></p>
+<p>Unofficial concept preview, made for TheRealNapNap.</p>
+</footer>
+</main>
+<script>
+(function(){
+  // Schedule-based only: this does not check whether Twitch is actually live.
+  var hours={1:[16,19],2:[16,19],3:[16,19],5:[16,19],6:[15,19]};
+  function tick(){
+    var j=new Date(Date.now()+9*36e5), d=j.getUTCDay(), h=j.getUTCHours(), m=j.getUTCMinutes();
+    document.getElementById('clock').textContent='JST '+String(h).padStart(2,'0')+':'+String(m).padStart(2,'0');
+    var box=document.getElementById('status'), now=h*60+m, slot=hours[d];
+    var on=!!slot&&now>=slot[0]*60&&now<slot[1]*60, title, sub;
+    if(on){title='Scheduled to be live now';sub='Until 7pm JST. Check Twitch.';}
+    else{
+      for(var i=0;i<8;i++){
+        var day=(d+i)%7, s=hours[day];
+        if(!s||(i===0&&now>=s[0]*60))continue;
+        var left=i*1440+s[0]*60-now;
+        title='Next stream in '+(left>=1440?Math.floor(left/1440)+'d ':'')+Math.floor(left%1440/60)+'h '+left%60+'m';
+        var start=new Date(Date.now()+left*6e4);
+        sub='Your time: '+start.toLocaleString('en-US',{weekday:'short',hour:'numeric',minute:'2-digit'});
+        break;
+      }
+    }
+    box.className='status'+(on?' on':'');
+    box.firstElementChild.textContent=title;
+    box.lastElementChild.textContent=sub;
+  }
+  tick();setInterval(tick,30000);
+})();
+</script>
+</body>
+</html>
